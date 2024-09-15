@@ -25,14 +25,19 @@ ABC is built on the idea that to **ACHIEVE** any outcome, whether personal or or
 For any sustained change to occur, the ABC model suggests that both **BEHAVIOURS** and **CAPABILITIES** must evolve together. One reinforces the other.
 
 - To leverage new or changed **CAPABILITIES** (like tools, processes, or resources), we often need to adjust our **BEHAVIOURS**. Similarly, to support shifts in **BEHAVIOURS**, we may need to create or modify **CAPABILITIES** like structures or systems that encourage and sustain those changes.
+<img width="912" alt="image" src="https://github.com/user-attachments/assets/feea1024-47d2-4f2b-a5e4-35824b7348b4">
+
   
 - If change efforts focus solely on one area, an imbalance can occur. For example, if we invest too much in changing **BEHAVIOURS** without updating **CAPABILITIES**, it may drain energy and motivation, as individuals must compensate for inadequate resources. Conversely, introducing new systems or tools without fostering the necessary **BEHAVIOURAL** shifts can lead to underutilisation of those resources.
 
-A key idea in ABC is that **BEHAVIOURS** support **CAPABILITIES**, and **CAPABILITIES** support **BEHAVIOURS**. These two elements are intertwined and symbiotic. There is no linear cause and effect—changes in one area can directly or indirectly influence the other. Both must be aligned to sustain meaningful change.
+<img width="912" alt="image" src="https://github.com/user-attachments/assets/75559093-3a5a-4873-84b5-b3127f21f40f">
+<img width="912" alt="image" src="https://github.com/user-attachments/assets/85414fdf-4d7d-454a-b4f6-85d1ff68c2c9">
+
+A key concept in ABC is that **BEHAVIOURS** support **CAPABILITIES**, and **CAPABILITIES** support **BEHAVIOURS**. These two elements are intertwined and symbiotic. There is no linear cause and effect—changes in one area can directly or indirectly influence the other. Both must be aligned to sustain meaningful change.
 
 ### Why not ACB?
 
-While it could be argued to call the model **ACB** (Capabilities before Behaviours), **ABC** simply has a better ring to it! Beyond the catchy name, it recognises that in practice, clients may reassess their goals (what they seek to **ACHIEVE**) based on their evolving understanding of the **BEHAVIOURS** and **CAPABILITIES** needed. As the model shows, B and C can influence A, making the process dynamic and iterative.
+While it could be argued to call the model **ACB** (Capabilities before Behaviours), **ABC** has a better ring to it! Beyond the catchy name, it recognises that clients may reassess their goals (what they seek to **ACHIEVE**) based on their evolving understanding of the **BEHAVIOURS** and **CAPABILITIES** needed. As the model shows, B and C can influence A, making the process dynamic and iterative.
 
 ## Quick Start Guide
 
