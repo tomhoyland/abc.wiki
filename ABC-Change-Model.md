@@ -1,18 +1,16 @@
-# ABC Change Model
-
 The **ACHIEVE, BEHAVIOURS, CAPABILITIES (ABC)** Change Model is a simple and flexible tool created to help coaches, mentors, consultants, and their clients quickly and clearly understand the changes in **BEHAVIOURS** and **CAPABILITIES** necessary to sustainably **ACHIEVE** an outcome. ABC is designed to be easy to grasp, small enough to fit on a bar napkin, stay in your head, and easily scale for use in various contexts.
 
-## What is it?
+# What is it?
 
 ABC is intended to be a lightweight and memorable coaching, mentoring, and consulting tool that provides high value with minimal effort to adopt. It can be used in a variety of settings, from one-on-one coaching sessions to working with teams or even managing large-scale organisational change. 
 
 The model offers a quick and clear way to help clients assess the vision or target state they would like to **ACHIEVE** and identify what changes in **BEHAVIOURS** and **CAPABILITIES** are needed to reach that goal. While it is simple on the surface, ABC has enough depth to be adaptable and applicable in many situations.
 
-## Who is it for?
+# Who is it for?
 
 ABC is designed for a wide range of professionals, including **Facilitators, Coaches, Mentors, Consultants, Product Managers, Leaders, and Organisational Development/Change Practitioners**. Whether you're guiding personal development or navigating organisational transformation, ABC can be easily tailored to suit your profession and context.
 
-## Key Concepts
+# Key Concepts
 
 ABC is built on the idea that to **ACHIEVE** any outcome, whether personal or organisational, it is essential to invest energy into both **BEHAVIOURS** and **CAPABILITIES**.
 
@@ -34,11 +32,11 @@ A key concept in ABC is that **BEHAVIOURS** support **CAPABILITIES**, and **CAPA
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/75559093-3a5a-4873-84b5-b3127f21f40f">
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/85414fdf-4d7d-454a-b4f6-85d1ff68c2c9">
 
-### Why not ACB?
+## Why not ACB?
 
 While it could be argued to call the model **ACB** (Capabilities before Behaviours), **ABC** has a better ring to it! Beyond the catchy name, it recognises that clients may reassess their goals (what they seek to **ACHIEVE**) based on their evolving understanding of the **BEHAVIOURS** and **CAPABILITIES** needed. As the model shows, B and C can influence A, making the process dynamic and iterative.
 
-## Quick Start Guide
+# Quick Start Guide
 
 1. **The A - What do you want to ACHIEVE?**
    - Start by considering your current situation:
@@ -64,7 +62,7 @@ While it could be argued to call the model **ACB** (Capabilities before Behaviou
 
 It’s important to note that **BEHAVIOURS** and **CAPABILITIES** are often entangled. As you reflect, you may find yourself looping back and forth, and that’s perfectly fine!
 
-## What makes ABC so useful?
+# What makes ABC so useful?
 
 ABC’s simplicity makes it easy to integrate into coaching or consulting sessions without disrupting the flow of conversations. It can be drawn quickly, even on a bar napkin, or used on a flipchart during workshops. Participants can use Post-it Notes or cards to structure group discussions, making it a versatile tool for coaches, facilitators, and consultants alike.
 
@@ -92,6 +90,6 @@ ABC helps avoid premature solutions by ensuring you understand the problem befor
 
 ABC complements **OKRs** by breaking down what **BEHAVIOURS** and **CAPABILITIES** are required to achieve a key result. For example, if a goal is to "Increase Sales by X%", ABC helps identify what behaviours need to change and what supporting capabilities are necessary for success. It’s a quick and efficient way to understand what needs to change to increase the likelihood of achieving objectives.
 
-## Limitations
+# Limitations
 
 ABC doesn’t explore the deeper **“Why”** behind a goal—that’s for the coach and client to work through. It’s focused purely on the **how** of achieving the outcome. Coaches should ensure that the client fully understands their problem and objectives before moving into action planning. ABC provides a framework for navigating the path, but the direction and purpose should be clear first.
