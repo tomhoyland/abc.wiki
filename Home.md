@@ -1,101 +1,93 @@
-**ABC Change Model**
+# ABC Change Model
 
-_The ACHIEVE, BEHAVIOURS, CAPABILITIES **(ABC)** Change Model is a small tool created to help coaches, mentors, consultants and their clients quickly and clearly understand what changes in **BEHAVIOURS** and **CAPABILITIES** are needed to sustainably **ACHIEVE** an outcome, with minimal effort and explanation. **ABC** is designed to be simple and small enough to fit on a bar napkin but can easily scale to be used in a range of contexts._
+The **ACHIEVE, BEHAVIOURS, CAPABILITIES (ABC)** Change Model is a simple and flexible tool created to help coaches, mentors, consultants, and their clients quickly and clearly understand the changes in **BEHAVIOURS** and **CAPABILITIES** necessary to sustainably **ACHIEVE** an outcome. ABC is designed to be easy to grasp, small enough to fit on a bar napkin, stay in your head, and easily scale for use in various contexts.
 
+## What is it?
 
+ABC is intended to be a lightweight and memorable coaching, mentoring, and consulting tool that provides high value with minimal effort to adopt. It can be used in a variety of settings, from one-on-one coaching sessions to working with teams or even managing large-scale organisational change. 
 
-**What is it?**
+The model offers a quick and clear way to help clients assess the vision or target state they would like to **ACHIEVE** and identify what changes in **BEHAVIOURS** and **CAPABILITIES** are needed to reach that goal. While it is simple on the surface, ABC has enough depth to be adaptable and applicable in many situations.
 
-**ABC** is intended to be a lightweight and memorable coaching, mentoring and consulting tool. It can be used at a variety of levels, from one-on-one coach/client work, within and across teams, and in large-scale organisational change. **ABC** provides a quick and clear way to assess the vision or target state a client would like to ACHIEVE, which enables them to reach an outcome and then looks at what is needed to enable that.  
+## Who is it for?
 
+ABC is designed for a wide range of professionals, including **Facilitators, Coaches, Mentors, Consultants, Product Managers, Leaders, and Organisational Development/Change Practitioners**. Whether you're guiding personal development or navigating organisational transformation, ABC can be easily tailored to suit your profession and context.
 
+## Key Concepts
 
-**Who is it for?**
+ABC is built on the idea that to **ACHIEVE** any outcome, whether personal or organisational, it is essential to invest energy into both **BEHAVIOURS** and **CAPABILITIES**.
 
-Facilitators, Coaches, Mentors, Consultants, Product Managers, Mentors, Leaders, Organisational Development/Change People. You name it, give it a try and I'll add your profession here.
-
-
-
-**More Information**
-
-**ABC** builds on the concept that to ACHIEVE an outcome or form of change, be it personal or organisational, it is necessary to invest energy in creating and changing both _BEHAVIOURS_ and _CAPABILITIES_. 
-  - **BEHAVIOURS** are internal to you and me. They are the things we pay attention to, how we see the world, the choices we make, our biases, decision-making processes and proclivities. BEHAVIOURS can sometimes be intrinsic motivators.
-    - BEHAVIOURS can be supported and strengthened by external structures - termed CAPABILITIES.
-      - _Why not just call them structures?_   Structures didn't begin with a 'C'.   :) 
-  - **CAPABILITIES** are things that are external to you and I. They are more often than not tangible and sometimes physical - such as rules, processes, organisational structures, money, metrics, resources, tools and technologies. CAPABILITIES can sometimes be extrinsic motivators.
-    - CAPABILITIES can be utilised by our BEHAVIOURS, which can amplify their effectiveness.  
-
-
-
-**Even More Information**
-
-For us to successfully ACHIEVE a sustained change towards an outcome, the **ABC** model posits that changes must take place to both BEHAVIOURS and CAPABILITIES. One supports the other. 
-
-  - For us to take advantage of new or changed CAPABILITIES, e.g. resources, tools, processes and information, we often need to change our BEHAVIOURS. Through the availability of new CAPABILITIES, our BEHAVIOURS themselves are changed. 
-  - For us to support changes in BEHAVIOUR, is it often necessary to create, acquire, change or develop CAPABILITIES that provide us with structures, processes, information or external motivators. As our BEHAVIOURS change, so do our needs of the CAPABILITIES that support them.
-
-> We shape our tools and, in turn, our tools shape us.
-
-When we invest in one in isolation from the other, an imbalance or debt can occur, e.g. increased energy is directed towards changes in BEHAVIOUR to compensate for the insufficient investment made in changing CAPABILITIES. This might create a scenario where excessive amounts of internal energy, and intrinsic motivation are being invested in maintaining a system, way of working, compensating for the absent structures. Alternatively, a situation might occur where changes are made to CAPABILITIES (processes, tools, or processes example) but without sufficient investment in changes to BEHAVIOURS to support their effective use. This might result in superficial changes to BEHAVIOURS, which when supporting CAPABILITIES are reduced or removed, begin to degrade or regress.
-
-A key concept within **ABC** is that BEHAVIOURS support CAPABILITIES and CAPABILITIES support BEHAVIOURS. There is no linear cause and effect between one and the other. They are seen as entangled and symbiotic. Some have direct effects on the other, others are indirect, and everything in between. 
-  - _So why not call it ACB?_   ACB doesn't have the same ring to it as **ABC**.  :) 
-
-But it doesn't end there. It's also possible that as a client unpacks and understands the BEHAVIOURS and CAPABILITIES sought to ACHIEVE an outcome, they may discover that these are not viable, achievable or desirable. This might prompt a reassessment of what they seek to ACHIEVE. B and C also effect A. Again, nothing is simple.
-
-
-
-**Quick Start Guide**
-
-**A) The A - What do you want to ACHIEVE?**  
+- **BEHAVIOURS** are the internal processes that shape how we see the world, make decisions, and spend our time. They encompass our attention, biases, and proclivities, which can be intrinsic motivators. While **BEHAVIOURS** can be observed and are central to change, they require patience and time to develop.
   
-  _Consider, right now..._
+- **CAPABILITIES** are external elements that support and sustain our **BEHAVIOURS**. These can be tangible and often physical, like tools, structures, processes, resources, or reward systems. **CAPABILITIES** can be established quickly and often serve as extrinsic motivators. Importantly, while **BEHAVIOURS** may disappear when we do, **CAPABILITIES** remain and can outlast the individuals who use them.
+
+## The Thinking Behind ABC
+
+For any sustained change to occur, the ABC model suggests that both **BEHAVIOURS** and **CAPABILITIES** must evolve together. One reinforces the other.
+
+- To leverage new or changed **CAPABILITIES** (like tools, processes, or resources), we often need to adjust our **BEHAVIOURS**. Similarly, to support shifts in **BEHAVIOURS**, we may need to create or modify **CAPABILITIES** like structures or systems that encourage and sustain those changes.
   
-  - What state would you like to change?
-  - What action would you like to be able to take that you can't?
-  - What would you like to be able to do tomorrow, that you can't do today?
-  - What needs to be in place for you to be able to - enter, compete in, or excel in that market/area?
+- If change efforts focus solely on one area, an imbalance can occur. For example, if we invest too much in changing **BEHAVIOURS** without updating **CAPABILITIES**, it may drain energy and motivation, as individuals must compensate for inadequate resources. Conversely, introducing new systems or tools without fostering the necessary **BEHAVIOURAL** shifts can lead to underutilisation of those resources.
 
-**B) The B - BEHAVIOURS**
-  
-  _So, to get there, consider..._
-  
-  - What are the BEHAVIOURS we have right now?
-    - These might be; Biases? Decision Making Processes? Our Choices? What we Pay Attention to? What we Value? How we Engage with and Treat Others? Where we Invest our Time and Energy? Our Diet?
-  - Do these move us closer towards or further away from what we want to ACHIEVE?
-  - What BEHAVIOURS need to change or be encouraged in you, your team or your organisation to move us closer to what you want to ACHIEVE?
-    - What kind(s) of changes are these? Doing more of something? Doing less of something? Stopping something? Starting something?
-  - _**This is HOW we get there with WHAT we have**_
+A key idea in ABC is that **BEHAVIOURS** support **CAPABILITIES**, and **CAPABILITIES** support **BEHAVIOURS**. These two elements are intertwined and symbiotic. There is no linear cause and effect—changes in one area can directly or indirectly influence the other. Both must be aligned to sustain meaningful change.
 
-  _Now you know this, consider what CAPABILITIES are needed to support these BEHAVIOURS?_
+### Why not ACB?
 
+While it could be argued to call the model **ACB** (Capabilities before Behaviours), **ABC** simply has a better ring to it! Beyond the catchy name, it recognises that in practice, clients may reassess their goals (what they seek to **ACHIEVE**) based on their evolving understanding of the **BEHAVIOURS** and **CAPABILITIES** needed. As the model shows, B and C can influence A, making the process dynamic and iterative.
 
-**C) The C - CAPABILITIES**
-  
-  _So, to get there, consider..._
- 
-  - What are the CAPABILITIES, structures or resources we have right now?
-    - These might be; Processes? Metrics? Rules? Policies? Reward and Recognition Systems? Organisational Structures? Tools? Information? Technologies? Money? Resources and Assets?
-  - Do these move us closer towards or pull us further away from what we want to ACHIEVE?
-  - What CAPABILITIES need to change, whether they are in your control, your teams or your organisations, to move us closer to what you want to ACHIEVE?
-    - What kind(s) of changes are these? Changing something? Obtaining Something? Doing more of something? Doing less of something? Stopping something? Starting something?
-  - _**This is WHAT we need to support HOW get there**_
+## Quick Start Guide
 
-  _Now you know this, consider what BEHAVIOURS are needed to utilise these CAPABILITIES?_
+1. **The A - What do you want to ACHIEVE?**
+   - Start by considering your current situation:
+     - What state would you like to change?
+     - What actions do you want to take that you can’t currently?
+     - What do you want to achieve tomorrow that you can’t today?
+     - What must be in place for you to excel in your desired area?
 
-FYI - it's possible to get into a loop here, but that's ok, we mentioned these things are often entangled. 
+2. **The B - BEHAVIOURS**
+   - Next, consider your current **BEHAVIOURS**:
+     - What behaviours are guiding your choices, attention, and decisions right now?
+     - Are they moving you closer to, or further from, your goal?
+     - What changes in **BEHAVIOURS**—either doing more, less, starting, or stopping something—are necessary in you, your team, or your organisation?
+     - **BEHAVIOURS** are **how** we utilise **what** we have to get to where we want to go.
+   - Now consider: what **CAPABILITIES** do you need to support these new **BEHAVIOURS**?
 
+3. **The C - CAPABILITIES**
+   - What **CAPABILITIES**, structures, or resources do you currently have?
+     - Think about processes, tools, metrics, policies, and resources.
+     - Are they moving you closer to or further away from your goal?
+     - What changes in **CAPABILITIES**—whether within your control or external—are needed to support the required **BEHAVIOURAL** changes?
+     - **CAPABILITIES** are **what** we need to support **how** we get there.
 
+It’s important to note that **BEHAVIOURS** and **CAPABILITIES** are often entangled. As you reflect, you may find yourself looping back and forth, and that’s perfectly fine!
 
-**What's so useful about ABC?**
+## What makes ABC so useful?
 
-1) **ABC aims to be simple.** It can help coaches and clients to structure thinking and conversation when working one-on-one, avoiding breaking the flow of coaching conversations (nobody wants that) to draw or illustrate. Consultants can quickly draw it on a bar napkin to frame a conversation with an exec (should they find themselves in a bar). Facilitators can use it on a flipchart or whiteboard when facilitating an event. Workshop participants can easily use it with Post It Notes and Cards to structure discussions.
-3) **ABC can be used in different contexts and is complementary.** It doesn't have prerequisites or form part of any framework. If you like using techniques like Clean Language you can add them into **ABC**. Like Co-Active Coaching? Sure, combine **ABC** with Co-Active too. When working in a team, product or technology context, **ABC** can complement other tools such as Impact Mapping and User Story Mapping, shaping work, clarifying or expanding. The end goal isn't **ABC**, the end goal is helping clients clarify what they need on their path to their end goal.
-4) **ABC can be sliced, lined up and stacked.** **ABC** as a tool is designed to be small and compact. We know that big things often come from small changes. And smaller changes are easier to visualise, convey, decide on the steps to get there, make progress towards, measure that progress and see the result. We can abandon smaller things quicker if they're not right for us, don't feel right or the destination has changed. So like a large Epic that can be broken into smaller User Stories, it's possible to break down a large **ABC** into smaller **ABCs**. **ABCs** can be stacked in a linear way, where one **ABC** leads to another. That means when you ACHIEVE one, you ACHIEVE something. That's banked and a foundation to build on for the next one. You never lose it, it's great for measuring progress and it's great for the client. Or you can have multiple **ABCs** taking place at any one time. This might be more useful in an organisation context, where you aim want to ACHIEVE a much larger change (or 'transformation') that requires multiple achievements and outcomes that ladder into each other, becoming greater than the sum of their parts. Remember, bigger isn't always better and simple is easy to convey. 
+ABC’s simplicity makes it easy to integrate into coaching or consulting sessions without disrupting the flow of conversations. It can be drawn quickly, even on a bar napkin, or used on a flipchart during workshops. Participants can use Post-it Notes or cards to structure group discussions, making it a versatile tool for coaches, facilitators, and consultants alike.
 
+By helping clients and teams identify which **BEHAVIOURS** and **CAPABILITIES** need to evolve, ABC clarifies the path towards achieving a goal. It provides both a high-level overview and deeper insights, revealing that sustained change in one area requires adjustments in the other. ABC can be combined with other methodologies like **Impact Mapping**, **User Story Mapping**, or even **Co-Active Coaching**, making it highly complementary and adaptable.
 
+## Applications of ABC
 
-**Limitations and Notes**
+1. **Early engagements**: ABC provides a quick way for clients to identify potential changes to explore on their journey toward their desired outcome. This creates an early backlog of experiments, ideas, and actions balanced between **BEHAVIOURS** and **CAPABILITIES**, allowing for fast feedback and adjustment.
 
-1) This does not consider 'the Why' a person, team or organisation would like to ACHIEVE something. That is for the client and coach to understand as part of the work they do. **ABC** is only concerned with the path to get there. **ABC** can be used at any time in a coaching conversation, but a coach should be mindful to avoid a premature move to action and change before the Problem and Person are understood.
-2) Clients should consider and reflect on whether the BEHAVIOURS and CAPABILITIES identified are 'right for them'. During the use of **ABC** there is a high possibility that a client will uncover that the means to ACHIEVE the outcome being sought does not align with their own values, are not viable or achievable within their constraints or systems.  This is useful information for both parties, providing the opportunity to change assess progress and decide where to go next. 
+2. **Mid-programme interventions**: In situations where a change initiative is encountering resistance or backsliding, ABC can serve as a helpful interruption. It provides a simple, clear tool to assess which **BEHAVIOURS** or **CAPABILITIES** are not aligned with the organisation’s goals, allowing for refinement of strategies and actions.
+
+3. **One-on-one coaching**: ABC is a useful prompt for exploring what needs to happen for a client’s desired change to occur, be sustained, and be successful.
+
+4. **Scalability**: ABC can be applied across multiple groups or levels of seniority, offering a comprehensive assessment of how a goal can be achieved. It reveals when **BEHAVIOURS** and **CAPABILITIES** determined by one group might conflict with the priorities of another, enabling open dialogue and more effective change strategies.
+
+## Small Changes, Big Impact
+
+ABC is designed to be small and compact because smaller changes are easier to visualise, plan, and measure. They’re also easier to adjust if they aren’t yielding the right results. Like breaking a large **Epic** into smaller **User Stories**, you can break down a larger ABC into smaller ABCs, stacking them in a way that builds momentum and tracks progress. This makes it ideal for managing both individual and organisational transformations.
+
+## Premature Optimisation
+
+ABC helps avoid premature solutions by ensuring you understand the problem before implementing changes. It reveals when **BEHAVIOURS** or **CAPABILITIES** are mistaken for the desired outcome, and helps identify how each solution contributes towards the goal.
+
+## ABC and OKRs
+
+ABC complements **OKRs** by breaking down what **BEHAVIOURS** and **CAPABILITIES** are required to achieve a key result. For example, if a goal is to "Increase Sales by X%", ABC helps identify what behaviours need to change and what supporting capabilities are necessary for success. It’s a quick and efficient way to understand what needs to change to increase the likelihood of achieving objectives.
+
+## Limitations
+
+ABC doesn’t explore the deeper **“Why”** behind a goal—that’s for the coach and client to work through. It’s focused purely on the **how** of achieving the outcome. Coaches should ensure that the client fully understands their problem and objectives before moving into action planning. ABC provides a framework for navigating the path, but the direction and purpose should be clear first.
