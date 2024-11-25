@@ -27,7 +27,7 @@ For any sustained change to occur, the ABC model suggests that both **BEHAVIOURS
 
 - To leverage new or changed **CAPABILITIES** (like tools, processes, or resources), we often need to adjust our **BEHAVIOURS**. Similarly, to support shifts in **BEHAVIOURS**, we may need to create or modify **CAPABILITIES** like structures or systems that encourage and sustain those changes.
   
-- If change efforts focus solely on one area, an imbalance can occur. For example, if we invest too much in changing **BEHAVIOURS** without updating **CAPABILITIES**, it may drain energy and motivation, as individuals must compensate for inadequate resources. Conversely, introducing new systems or tools without fostering the necessary **BEHAVIOURAL** shifts can lead to underutilisation of those resources.
+- If change efforts focus solely on one area, an imbalance can occur. For example, if we invest too much in changing **BEHAVIOURS** without updating **CAPABILITIES**, it may drain energy and motivation, as individuals must compensate for inadequate resources. Conversely, introducing new systems or tools without cultivating the necessary **BEHAVIOURAL** shifts can lead to underutilisation of those resources.
 
 A key concept in ABC is that **BEHAVIOURS** support **CAPABILITIES**, and **CAPABILITIES** support **BEHAVIOURS**. These two elements are intertwined and symbiotic. There is no linear cause and effect—changes in one area can directly or indirectly influence the other. Both must be aligned to sustain meaningful change.
 
